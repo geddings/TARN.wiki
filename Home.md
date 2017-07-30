@@ -11,11 +11,7 @@ Configuring a new Autonomous System:
 With _\<as-json\>_ being:  
 ```json
 {
-    "as-number"       ************
-***
-
-***
-: "1",
+    "as-number"       : "1",
     "internal-prefix" : "10.0.0.0/16"
 }
 ```
