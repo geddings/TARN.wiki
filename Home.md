@@ -23,8 +23,8 @@ ________
 Getting a specific Autonomous System:  
 `curl http://<controller-ip>:<rest-port>/wm/tarn/as/<as-number>/json`  
 ________
-Adding a prefix to an Autonomous System:  
-`curl -X PUT http://<controller-ip>:<rest-port>/wm/tarn/as/<as-number>/json -d '<json>'`  
+Adding|Removing a prefix to|from an Autonomous System:  
+`curl -X PUT|DELETE http://<controller-ip>:<rest-port>/wm/tarn/as/<as-number>/json -d '<json>'`  
 With _\<json\>_ being:  
 ```json
 {
