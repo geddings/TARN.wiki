@@ -11,7 +11,7 @@ Getting every configured Autonomous System:
 `curl http://<controller-ip>:<rest-port>/wm/tarn/as/json`
 
 Configuring a new Autonomous System:  
-`curl -X PUT http://<controller-ip>:<rest-port>/wm/tarn/as/json -d '<json>'` <--*Notice the tick marks around \<as-json\>*  
+`curl -X PUT http://<controller-ip>:<rest-port>/wm/tarn/as/json -d '<json>'` <--*Notice the tick marks around \<json\>*  
 With _\<json\>_ being:  
 ```json
 {
