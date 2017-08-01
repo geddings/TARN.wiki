@@ -3,13 +3,13 @@
 ## REST APIs for interacting with TARN
 
 ### General
-Getting general info about the TARN service:  
+Getting general info about the TARN service:   
 `curl http://<controller-ip>:<rest-port>/wm/tarn/info/json`
-
+________
 ### Autonomous Systems
 Getting every configured Autonomous System:  
 `curl http://<controller-ip>:<rest-port>/wm/tarn/as/json`
-
+________
 Configuring a new Autonomous System:  
 `curl -X PUT http://<controller-ip>:<rest-port>/wm/tarn/as/json -d '<json>'` <--*Notice the tick marks around \<json\>*  
 With _\<json\>_ being:  
@@ -19,10 +19,10 @@ With _\<json\>_ being:
     "internal-prefix" : "10.0.0.0/16"
 }
 ```
-
+________
 Getting a specific Autonomous System:  
 `curl http://<controller-ip>:<rest-port>/wm/tarn/as/<as-number>/json`  
-
+________
 Adding a prefix to an Autonomous System:  
 `curl -X PUT http://<controller-ip>:<rest-port>/wm/tarn/as/<as-number>/json -d '<json>'`  
 With _\<json\>_ being:  
@@ -31,3 +31,4 @@ With _\<json\>_ being:
     "prefix" : "40.0.0.0/16"
 }
 ```
+________
